@@ -1,5 +1,3 @@
-## First
-
 **PRIMACE** is a web application built mainly in `R` language shiny package, to predict first year major adverse cardiovascular events (**MACE**) following primary percutaneous coronary intervention (**PPCI**).  
 In this wiki, I described  step by step  each levels to produce fully functional **PRIMACE** app.
 Steps which are covered here are as follows:
@@ -14,6 +12,3 @@ Steps which are covered here are as follows:
 9. `devtools::test()` to run all tests in `testthat/` directory.
 10. `devtools::check()` to automatically run `R CMD CHECK` in rstudio.
 11. Add `Dockerfile` in package directory to create an image of current app, ready to deploy.
-
-## Second
-asdsad
