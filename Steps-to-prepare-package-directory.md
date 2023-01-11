@@ -1,22 +1,13 @@
 ## Initial structure of package directory
+## Initial struction of each R package
 ```markdown
 primace/
-├── data
 ├── DESCRIPTION
-├── Dockerfile
-├── LICENSE
 ├── LICENSE.md
-├── man
 ├── NAMESPACE
-├── node-js
 ├── primace.Rproj
 ├── R
-├── README.md
-├── renv
-├── renv.lock
-├── rsconnect
-├── tests
-└── tmp
+└── README.md
 ```
 
 1. `mkdir PRIMACE && cd PRIMACE`, to create a directory with the name of your package and change current directory to it.
