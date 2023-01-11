@@ -1,7 +1,7 @@
 ## Initial structure of package directory
-### Initial struction of each R package
+### Basic structior of each R package
 ```markdown
-primace/
+PRIMACE/
 ├── DESCRIPTION
 ├── LICENSE.md
 ├── NAMESPACE
