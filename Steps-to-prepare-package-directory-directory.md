@@ -16,6 +16,3 @@ PRIMACE/
 4. `devtools::create()` to automatically add **R directory**, **NAMESPACES** file and **DESCRIPTION** files in package directory.
 5. `usethis::use_mit_licence()` to add MIT licence for your project.
 6. `usethis::use_readme_md()` to add README.md file, then modify its content as you want.
-7. `install.packages('renv')`, a package to create a R environment.
-8. `renv::init()`, to intiate and activate environment. It creates a `renv` directory in package main directory, which contains `activate.R` r script that actuvate R environment.
-
