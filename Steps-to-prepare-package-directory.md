@@ -1,5 +1,5 @@
 ## Initial structure of package directory
-## Initial struction of each R package
+### Initial struction of each R package
 ```markdown
 primace/
 ├── DESCRIPTION
