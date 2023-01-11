@@ -1,4 +1,3 @@
-## Steps to prepare package directory
 1. `mkdir PRIMACE && cd PRIMACE`, to create a directory with the name of your package and change current directory to it.
 2. Open Rstudio and run following steps (3 to 10) in console.
 3. `install.packages("devtools")` to install `devtools` package created by Hadley Wickham which fascilitates package development.
