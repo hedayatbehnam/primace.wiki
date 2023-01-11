@@ -1,9 +1,23 @@
 ## Initial structure of package directory
-PRIMACE/
-  - R/
-  - renv/
-  - DESCRIPTION
-  - NAMESPACES
+```markdown
+primace/
+├── data
+├── DESCRIPTION
+├── Dockerfile
+├── LICENSE
+├── LICENSE.md
+├── man
+├── NAMESPACE
+├── node-js
+├── primace.Rproj
+├── R
+├── README.md
+├── renv
+├── renv.lock
+├── rsconnect
+├── tests
+└── tmp
+```
 
 1. `mkdir PRIMACE && cd PRIMACE`, to create a directory with the name of your package and change current directory to it.
 2. Open Rstudio and run following steps (3 to 10) in console.
