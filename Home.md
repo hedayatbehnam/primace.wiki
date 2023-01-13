@@ -1,6 +1,6 @@
 **PRIMACE** is a web application built mainly in `R` language shiny package, to predict first year major adverse cardiovascular events (**MACE**) following primary percutaneous coronary intervention (**PPCI**).  
 Beside from applicability of this project for end-users, it would be useful for new developers to observe and learn steps of implementing Machine Learning Operationals (MLOps).  
-
+### MLOps steps would be covered in this wiki:
 1. Structuring the project directory and environment.
 2. Initiating app version control on github by creating a repository.
 3. Buy a Platfrom as a Service (Paas) cloud server(AWS, google.cloud, Microsofr Azue, etc.).
